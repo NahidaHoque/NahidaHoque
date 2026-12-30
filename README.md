@@ -259,6 +259,15 @@ alt="GitHub Contribution Streak"/>
 - **Email:** [nahidahoque44@gmail.com](mailto:nahidahoque44@gmail.com)
 
 ---
+## Copyright & Usage
+
+© 2026 Nahida Hoque. All rights reserved.
+
+The original content and materials in this repository
+may not be reproduced, redistributed, or used without
+prior written permission.
+
+---
 
 <div align="center">
 
