@@ -242,8 +242,29 @@ Supervisor: Dr. Mohammad Manzurul Islam
 
 <!-- Add verified certifications here -->
 
-- [Certification Name](CERTIFICATE_LINK) — Issuing Organization
-- [Certification Name](CERTIFICATE_LINK) — Issuing Organization
+- [100% Merit Scholarship Certificate](https://drive.google.com/file/d/1vH80l9ZBM3kiz8ENX2Ka3Hb0TqdlVLLB/view?usp=drive_link) — East West University
+## Certifications
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="./assets/certificates/certificate-1.png"
+           width="250"/>
+      <br/>
+      <b>Machine Learning</b>
+      <br/>
+      Issuing Organization
+    </td>
+    <td align="center">
+      <img src="./assets/certificates/certificate-2.png"
+           width="250"/>
+      <br/>
+      <b>Deep Learning</b>
+      <br/>
+      Issuing Organization
+    </td>
+  </tr>
+</table>
 
 ---
 
