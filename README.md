@@ -4,10 +4,11 @@
 
 ### AI & Machine Learning | Data Science | Research
 
-**Computer Science Graduate | East West University**
+**M.Sc. in CSE | Gold Medalist | Former Graduate Teaching Assistant**
 
-Exploring intelligent systems, applied research,
-and data-driven solutions to real-world problems.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nahida-hoque-799a59282K)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=OjyjlC0AAAAJ&hl=en)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:nahidahoque44@gmail.com)
 
 </div>
 
@@ -15,115 +16,234 @@ and data-driven solutions to real-world problems.
 
 ## About Me
 
-I am a Computer Science graduate with experience
-as a Teaching Assistant at East West University.
+I am a Computer Science and Engineering postgraduate,
+Gold Medalist, and former Graduate Teaching Assistant
+at East West University.
 
-My interests lie in Artificial Intelligence,
-Machine Learning, Data Science, and applied research.
+My professional and research interests lie at the
+intersection of Artificial Intelligence, Machine Learning,
+Data Science, and Software Engineering.
 
-I enjoy developing practical solutions, exploring
-new technologies, and transforming complex data
-into meaningful insights.
+I am passionate about developing intelligent systems,
+conducting applied research, and transforming complex
+data into meaningful, real-world solutions.
 
-- Currently exploring Generative AI and LLMs
-- Interested in applied AI and research collaboration
-- Experienced in teaching and technical problem-solving
-- Based in Dhaka, Bangladesh
-- Open to industry and research opportunities
+My experience includes academic research, teaching,
+deep learning, data analytics, and web application
+development.
+
+- Currently exploring Generative AI and Large Language Models.
+- Interested in applied AI, data-driven systems and research.
+- Experienced in Python, machine learning and full-stack development.
+- Open to industry opportunities and research collaborations.
 
 ---
 
-## What I Work On
+## Academic Highlights
 
-- Machine Learning and Deep Learning
-- Computer Vision and Image Classification
-- Data Analysis and Visualization
-- Natural Language Processing
-- Generative AI and Large Language Models
-- Applied Artificial Intelligence
+- **Gold Medalist** — M.Sc. in CSE, East West University
+- **4.00/4.00** — Master's CGPA
+- **3.85/4.00** — Bachelor's CGPA
+- **5 Research Publications** — IEEE Xplore and Elsevier
+- **Teaching Experience** — Undergraduate and Graduate
+- **100% Merit Scholarship** — East West University
 
 ---
 
 ## Research Interests
 
-- Artificial Intelligence
-- Deep Learning
+- Machine Learning and Deep Learning
 - Computer Vision
-- Explainable AI
 - Natural Language Processing
-- Applied Data Science
+- Generative AI and Large Language Models
+- Software Analytics
+- Data Mining and Data Science
+- Healthcare AI
 
 ---
 
-## Selected Publications
+## What I Work On
 
-<!-- Add your actual publications here -->
-
-| Publication | Venue | Year |
-|-------------|-------|------|
-| [REMP: A unique dataset of rare and endangered medicinal plants in Bangladesh for sustainable healing and biodiversity conservation.](https://www.sciencedirect.com/science/article/pii/S2352340924008588) | Journal | 2024 |
-
----
-| [Integration of Deep Learning Based Image Analysis in Lung Cancer Patholog](https://ieeexplore.ieee.org/document/11003919) | Conference | 2024 |
+- AI and Machine Learning Applications
+- Deep Learning and Image Classification
+- Data Analysis and Predictive Modeling
+- Research and Experimental Evaluation
+- Full-Stack Web Application Development
+- Database Management and Data Visualization
 
 ---
-| [Load Balancing Algorithm: A Markov Chain Model Using Queuing Theory Approach](https://ieeexplore.ieee.org/document/11003920) | Conference | 2024 |
+
+## Education
+
+| Degree | Institution | CGPA |
+|--------|-------------|------|
+| M.Sc. in CSE (2024–2025) | East West University | 4.00/4.00 |
+| B.Sc. in CSE (2020–2023) | East West University | 3.85/4.00 |
 
 ---
-| [Enhanced Cardiovascular Disease Prediction: A Comparative Analysis of Machine Learning Models with SMOTE Balancing.](https://ieeexplore.ieee.org/document/11159887) | Conference | 2025 |
 
----
-| [Enhanced Stress Detection via Heart Rate Data: A Feature Selection and Stacking Ensemble Approach.](https://ieeexplore.ieee.org/document/11160016) | Conference | 2025 |
+## Research Publications
+
+### Journal Publications
+
+**1. REMP: A unique dataset of rare and endangered medicinal plants in Bangladesh for sustainable healing and biodiversity conservation**
+
+- *Data in Brief, Elsevier, 2024*
+- [Read Publication](https://doi.org/10.1016/j.dib.2024.110895)
+
+### Conference Publications
+
+**2. Integration of Deep Learning Based Image Analysis in Lung Cancer Pathology**
+
+- *ICISET 2024 — IEEE Xplore*
+- [Read Publication](https://ieeexplore.ieee.org/document/11003919)
+
+**3. Load Balancing Algorithm: A Markov Chain Model Using Queuing Theory Approach**
+
+- *ICISET 2024 — IEEE Xplore*
+- [Read Publication](https://ieeexplore.ieee.org/document/11003920)
+
+**4. Enhanced Cardiovascular Disease Prediction: A Comparative Analysis of Machine Learning Models with SMOTE Balancing**
+
+- *NCIM 2025 — IEEE Xplore*
+- [Read Publication](https://ieeexplore.ieee.org/document/11159887)
+
+**5. Enhanced Stress Detection via Heart Rate Data: A Feature Selection and Stacking Ensemble Approach**
+
+- *NCIM 2025 — IEEE Xplore*
+- [Read Publication](https://ieeexplore.ieee.org/document/11160016)
+
+[View Google Scholar Profile](https://scholar.google.com/citations?user=OjyjlC0AAAAJ&hl=en)
 
 ---
 
 ## Featured Projects
 
-### [Deep Learning Powered Platform for Rare and Medicinal Plant Identification](https://github.com/NahidaHoque/A-Deep-Learning-Powered-Platform-for-Rare-and-Medicinal-Plant-Identification)
+### 1. [Deep Learning-Powered Platform for Rare and Medicinal Plant Identification](https://github.com/NahidaHoque/A-Deep-Learning-Powered-Platform-for-Rare-and-Medicinal-Plant-Identification)
 
-A deep learning-based platform for identifying
-rare and medicinal plants.
+**Deep Learning | Computer Vision | Research**
 
-**Domain:** Deep Learning, Computer Vision
+A deep learning-based platform for identifying rare
+and medicinal plants, developed as an undergraduate
+thesis project.
 
-### [Sweet Scoops](https://github.com/NahidaHoque/Sweet-Scoops)
+- Applied computer vision and image classification.
+- Developed an AI-powered plant identification platform.
+- Connected applied deep learning with biodiversity conservation.
 
-A web development project demonstrating
-application development and backend integration.
+### 2. Blockchain-Driven Medical Equipment Supply Chain
 
-**Domain:** Web Development, PHP
+**Deep Learning | Blockchain | Demand Prediction**
+
+Master's thesis research focused on a blockchain-driven
+medical equipment supply chain with deep learning-based
+demand prediction for the healthcare system of Bangladesh.
+
+### 3. [Sweet Scoops](https://github.com/NahidaHoque/Sweet-Scoops)
+
+**Web Development | PHP**
+
+A web application project demonstrating practical
+web development and backend programming skills.
+
+### 4. Medical Equipment Supply Website
+
+**React | Node.js | MongoDB**
+
+A full-stack web application for medical equipment
+supply management.
+
+---
+
+## Professional Experience
+
+### Graduate Teaching Assistant
+**East West University** | Jan 2024 – Present
+
+- Department of Computer Science and Engineering.
+- Courses: Data Structures and Object-Oriented Programming.
+- Supported students in programming and problem-solving.
+
+### Undergraduate Teaching Assistant
+**East West University** | Jul 2022 – Jan 2024
+
+- Department of Computer Science and Engineering.
+- Courses: Digital Logic Design and Structured Programming (C).
 
 ---
 
 ## Technical Skills
 
 ### Programming Languages
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 
-### AI & Machine Learning
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+### Artificial Intelligence & Machine Learning
+
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 
-### Data Science
+### Data Science & Analytics
+
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 
-### Development Tools
+### Web Development
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+
+### Database & Development Tools
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
 ---
 
+## Honors & Awards
+
+- **Gold Medal** — East West University (2024–2025)
+- **100% Merit Scholarship & Dean's List** — 2022
+- **75% Merit Scholarship & Dean's List** — 2023
+- **50% Merit Scholarship & Dean's List** — 2021
+
+---
+
+## Academic Theses
+
+### Master's Thesis
+
+**A Blockchain-Driven Medical Equipment Supply Chain with Deep Learning-Based Demand Prediction for the Healthcare System of Bangladesh**
+
+Supervisor: Dr. Mohammad Rifat Ahmmad Rashid
+
+### Bachelor's Thesis
+
+**A Deep Learning-Powered Platform for Rare and Medicinal Plant Identification**
+
+Supervisor: Dr. Mohammad Manzurul Islam
+
+---
+
 ## Certifications
 
-- [Certification Name](CERTIFICATE_LINK)
-- [Certification Name](CERTIFICATE_LINK)
-- [Certification Name](CERTIFICATE_LINK)
+<!-- Add verified certifications here -->
+
+- [Certification Name](CERTIFICATE_LINK) — Issuing Organization
+- [Certification Name](CERTIFICATE_LINK) — Issuing Organization
 
 ---
 
@@ -131,9 +251,9 @@ application development and backend integration.
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NahidaHoque&show_icons=true&theme=default)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=NahidaHoque&show_icons=true&theme=default&hide_border=true" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NahidaHoque&layout=compact&theme=default)
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NahidaHoque&layout=compact&theme=default&hide_border=true" />
 
 </div>
 
@@ -141,14 +261,15 @@ application development and backend integration.
 
 ## Connect With Me
 
-- LinkedIn: [LinkedIn Profile](www.linkedin.com/in/nahida-hoque-799a59282K)
-- Google Scholar: [Scholar Profile](https://scholar.google.com/citations?user=OjyjlC0AAAAJ&hl=en)
-- Email: [Email Me](mailto:nahidahoque44@gmail.com)
+- **LinkedIn:** [Nahida Hoque](https://www.linkedin.com/in/nahida-hoque-799a59282K)
+- **Google Scholar:** [Research Profile](https://scholar.google.com/citations?user=OjyjlC0AAAAJ&hl=en)
+- **Email:** [nahidahoque44@gmail.com](mailto:nahidahoque44@gmail.com)
 
 ---
 
 <div align="center">
 
-**Open to professional opportunities and research collaborations.**
+**Open to AI, Data Science, Software Engineering,  
+and Research Opportunities.**
 
 </div>
