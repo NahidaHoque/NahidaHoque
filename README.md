@@ -75,46 +75,24 @@ development.
 
 ## Education
 
-| Degree | Institution | CGPA |
-|--------|-------------|------|
-| M.Sc. in CSE (2024–2025) | East West University | 4.00/4.00 |
-| B.Sc. in CSE (2020–2023) | East West University | 3.85/4.00 |
+| Degree | Institution | CGPA | Awards |
+|--------|-------------|------|------|
+| M.Sc. in CSE (2024–2025) | East West University | 4.00/4.00 | Gold Medal |
+| B.Sc. in CSE (2020–2023) | East West University | 3.85/4.00 | Magna Cum Laude |
 
 ---
 
 ## Research Publications
 
-### Journal Publications
+| # | Publication | Venue | Year | Link |
+|---|-------------|-------|------|------|
+| 1 | **REMP: A unique dataset of rare and endangered medicinal plants in Bangladesh for sustainable healing and biodiversity conservation** | Elsevier – Data in Brief | 2024 | [DOI](https://doi.org/10.1016/j.dib.2024.110895) |
+| 2 | **Integration of Deep Learning Based Image Analysis in Lung Cancer Pathology** | IEEE – ICISET | 2024 | [IEEE](https://ieeexplore.ieee.org/document/11003919) |
+| 3 | **Load Balancing Algorithm: A Markov Chain Model Using Queuing Theory Approach** | IEEE – ICISET | 2024 | [IEEE](https://ieeexplore.ieee.org/document/11003920) |
+| 4 | **Enhanced Cardiovascular Disease Prediction: A Comparative Analysis of Machine Learning Models with SMOTE Balancing** | IEEE – NCIM | 2025 | [IEEE](https://ieeexplore.ieee.org/document/11159887) |
+| 5 | **Enhanced Stress Detection via Heart Rate Data: A Feature Selection and Stacking Ensemble Approach** | IEEE – NCIM | 2025 | [IEEE](https://ieeexplore.ieee.org/document/11160016) |
 
-**1. REMP: A unique dataset of rare and endangered medicinal plants in Bangladesh for sustainable healing and biodiversity conservation**
-
-- *Data in Brief, Elsevier, 2024*
-- [Read Publication](https://doi.org/10.1016/j.dib.2024.110895)
-
-### Conference Publications
-
-**2. Integration of Deep Learning Based Image Analysis in Lung Cancer Pathology**
-
-- *ICISET 2024 — IEEE Xplore*
-- [Read Publication](https://ieeexplore.ieee.org/document/11003919)
-
-**3. Load Balancing Algorithm: A Markov Chain Model Using Queuing Theory Approach**
-
-- *ICISET 2024 — IEEE Xplore*
-- [Read Publication](https://ieeexplore.ieee.org/document/11003920)
-
-**4. Enhanced Cardiovascular Disease Prediction: A Comparative Analysis of Machine Learning Models with SMOTE Balancing**
-
-- *NCIM 2025 — IEEE Xplore*
-- [Read Publication](https://ieeexplore.ieee.org/document/11159887)
-
-**5. Enhanced Stress Detection via Heart Rate Data: A Feature Selection and Stacking Ensemble Approach**
-
-- *NCIM 2025 — IEEE Xplore*
-- [Read Publication](https://ieeexplore.ieee.org/document/11160016)
-
-[View Google Scholar Profile](https://scholar.google.com/citations?user=OjyjlC0AAAAJ&hl=en)
-
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-View_All_Publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=OjyjlC0AAAAJ&hl=en)
 ---
 
 ## Featured Projects
