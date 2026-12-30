@@ -250,9 +250,25 @@ Supervisor: Dr. Mohammad Manzurul Islam
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=NahidaHoque&show_icons=true&theme=default&hide_border=true" />
+<img height="180"
+src="https://github-stats-extended.vercel.app/api?username=NahidaHoque&show_icons=true&theme=dark&hide_border=true"
+alt="Nahida Hoque GitHub Statistics"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NahidaHoque&layout=compact&theme=default&hide_border=true" />
+<img height="180"
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=NahidaHoque&layout=compact&theme=dark&hide_border=true"
+alt="Top Programming Languages"/>
+
+</div>
+
+---
+
+## GitHub Contribution Streak
+
+<div align="center">
+
+<img
+src="https://streak-stats.demolab.com?user=NahidaHoque&theme=dark&hide_border=true"
+alt="GitHub Contribution Streak"/>
 
 </div>
 
